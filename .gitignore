@@ -1,0 +1,5 @@
+# date de acces Wi-Fi - nu se publica
+**/include/secrets.h
+# fisiere generate de PlatformIO si VS Code
+**/.pio/
+**/.vscode/
